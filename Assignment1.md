@@ -25,5 +25,4 @@ I didn’t have time this week, but my next iteration was to try to use irregula
 
 **REFLECTING**
 
-After reading and coding this week, I had several realisations about making art with code. Do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum…
-
+After reading and coding this week, I had several realisations about making art with code. It could be argued that, art, or more specifically geometrical, non-figurative visual art, does not have a set of all-encompassing and inclusive principles that determines what creates aesthetically pleasing images and what does not. Despite the result of the author’s psychological tests suggesting there might be a common quality yet to be discovered, and expressing a strong belief that such underlying principles could be found using systematic and scientific approach, I’m not convinced…
