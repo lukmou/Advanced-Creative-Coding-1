@@ -6,13 +6,13 @@ Check out my work below, or visit my [website](https://fred.com) and [mastodon](
 
 #### Assignments
 
-1. [Assignment #1](Assignment1.md)
-1. [Assignment #2](Assignment2.md)
-1. [Assignment #3](Assignment3.md)
-1. [Assignment #4](Assignment4.md)
-1. [Assignment #5](Assignment5.md)
-1. [Assignment #6](Assignment6.md)
-7. [Final Project](FinalProject.md)
+* [Assignment #1](Assignment1.md)
+* [Assignment #2](Assignment2.md)
+* [Assignment #3](Assignment3.md)
+* [Assignment #4](Assignment4.md)
+* [Assignment #5](Assignment5.md)
+* [Assignment #6](Assignment6.md)
+* [Final Project](FinalProject.md)
 
 <br/>
 
