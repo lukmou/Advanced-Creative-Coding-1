@@ -2,7 +2,7 @@
 
 ## Assignment #1
 
-<img src="https://git.arts.ac.uk/dhowe/CCI-Course-Notebook/assets/1126/15b9d579-66f4-48e4-a689-24ae6eb12645" width="50">*Requirements: max 300 words, do NOT summarise the article*
+<img src="https://git.arts.ac.uk/dhowe/CCI-Course-Notebook/assets/1126/2c79d0d1-b3ae-4fa1-bd3a-1cca8a981fe1" width="70">&nbsp; nbsp; *max 300 words, do NOT summarise the article*
 
 ### READING
 
