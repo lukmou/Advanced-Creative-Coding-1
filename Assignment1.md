@@ -8,6 +8,7 @@
 
 After reading this week’s text, I had several questions and a critique. It could be argued that, art, or more specifically geometrical, non-figurative visual art, does not have a set of all-encompassing and inclusive principles that determines what creates aesthetically pleasing images and what does not. Despite the result of the author’s psychological tests suggesting there might be a common quality yet to be discovered, and expressing a strong belief that such underlying principles could be found using systematic and scientific approach, I’m not convinced…
 
+
 ### CODING
 
 ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) &nbsp; *Requirements: a title, at least one screenshot, plus one or more links to sketches in the p5.js editor (test them!)*
@@ -23,6 +24,7 @@ Once I got it working, I then thought about our discussion of image-pixels and w
 <img src="https://git.arts.ac.uk/acole/coding-one-journal/assets/712/67df2631-3225-4c8f-93f2-43bea5b46f35" width="469">
 
 Sketch #1: [ Self-portrait with quadtree](https://editor.p5js.org/)
+
 
 
 **REFLECTING** 
