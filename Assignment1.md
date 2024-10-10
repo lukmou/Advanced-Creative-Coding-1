@@ -2,7 +2,11 @@
 
 ## Assignment #1
 
+<img src="https://git.arts.ac.uk/dhowe/CCI-Course-Notebook/assets/1126/15b9d579-66f4-48e4-a689-24ae6eb12645" width="75">
+
 ### READING
+
+![img-Action_Required_Webstory]()
 
 ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) *Requirements: max 300 words, do NOT summarise the article*
 
