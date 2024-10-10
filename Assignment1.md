@@ -2,13 +2,11 @@
 
 ## Assignment #1
 
-<img src="https://git.arts.ac.uk/dhowe/CCI-Course-Notebook/assets/1126/2c79d0d1-b3ae-4fa1-bd3a-1cca8a981fe1" width="50"><super>&nbsp; &nbsp; *max 300 words, do NOT summarise the article*</super>
-
 ### READING
 
 ![img-Action_Required_Webstory]()
 
-![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) *Requirements: max 300 words, do NOT summarise the article*
+![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) &nbsp; &nbsp; *Requirements: max 300 words, do NOT summarise the article*
 
 After reading this week’s text, I had several questions and a critique. It could be argued that, art, or more specifically geometrical, non-figurative visual art, does not have a set of all-encompassing and inclusive principles that determines what creates aesthetically pleasing images and what does not. Despite the result of the author’s psychological tests suggesting there might be a common quality yet to be discovered, and expressing a strong belief that such underlying principles could be found using systematic and scientific approach, I’m not convinced…
 
