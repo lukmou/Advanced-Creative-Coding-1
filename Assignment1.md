@@ -2,7 +2,7 @@
 
 ## Assignment #1
 
-**READING**
+###READING
 
 After reading this week’s text, I had several questions and a critique. It could be argued that, art, or more specifically geometrical, non-figurative visual art, does not have a set of all-encompassing and inclusive principles that determines what creates aesthetically pleasing images and what does not. Despite the result of the author’s psychological tests suggesting there might be a common quality yet to be discovered, and expressing a strong belief that such underlying principles could be found using systematic and scientific approach, I’m not convinced…
 
