@@ -8,7 +8,7 @@ After reading this week’s text, I had several questions and a critique. It cou
 
 **CODING** 
 
-- ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) REQUIREMENTS: a title, at least one screenshot, plus one or more links to sketches in the p5.js editor (test them!)
+![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) REQUIREMENTS: a title, at least one screenshot, plus one or more links to sketches in the p5.js editor (test them!)
 
 This week I first tried to recreate the quad-tree algorithm we discussed in class from scratch, without using notes or chat-gpt. I mostly succeeded but had to refer back to [this reference](https://jimkang.com/quadtreevis/) several times as I went (included in the sketch’s comments).
 
