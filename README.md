@@ -2,7 +2,7 @@
 
 MSc/MA Modular at CCI. I'm Lukmou. Background in graphic design. My practice is very multidisciplinary. Ranging from editorial, corporate identity to 3D modelling and XD technology :) Hence, I picked this course! 
 
-a bit more about me outside of serious stuff, I love knitting. big fan of installation art. I have a pet hamster named Casper. I speak English, Thai and German....also a tad understanding of Danish.
+a bit more about me outside of serious stuff, I love knitting. big fan of installation art. I have a pet hamster named Casper. I speak English, Thai and German....also a tad understanding of Danish. I listen to basically any genre of music so it is very hard for me if you asked me to pick a favorite band. 
 
 Portfolio website (https://lukmou.cargo.site)
 
@@ -16,8 +16,12 @@ Portfolio website (https://lukmou.cargo.site)
 * [Assignment #6](Assignment6.md)
 * [Final Project](FinalProject.md)
 
-<br/>
+Okay, here are some of my past work:
 
+![alt text](<Image/Future Deluxe.jpg>)
+link to the video: https://vimeo.com/866022839
 
+![alt text](Image/Trip.jpg)
+link to the video: https://www.youtube.com/watch?v=tmPe0CR7fxk&t=1s
 
-<sub> Fukushima Redux, 2018 (detail) </sub>
+![alt text](Image/S-klein.jpg)
