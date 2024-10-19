@@ -18,8 +18,6 @@ Portfolio website (https://lukmou.cargo.site)
 
 <br/>
 
-An example of my work:
 
-![fukushima-redux-detail](https://git.arts.ac.uk/dhowe/Critical_Coding_One_2024/assets/1126/2e745ca4-932f-4222-ba6a-f2448ead28d9)
 
 <sub> Fukushima Redux, 2018 (detail) </sub>
