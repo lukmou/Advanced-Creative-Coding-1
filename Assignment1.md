@@ -24,19 +24,15 @@ In summary, I agree that designer who involve technology in their practice shoul
 
 ### Coding
 
-This week I first tried to recreate the quad-tree algorithm we discussed in class from scratch, without using notes or chat-gpt. I mostly succeeded but had to refer back to [this reference](https://jimkang.com/quadtreevis/) several times as I went (included in the sketch’s comments).
+Among all the option, I decided to go for loop animation. Depecting the feeling of a creative overwhelming. 
 
-![qtree-9](https://git.arts.ac.uk/acole/coding-one-journal/assets/712/0347ab31-5510-46a6-a686-4a65e187d2f8)
+**Sketch 1**
 
-Sketch #1: [Basic Quadtree](https://editor.p5js.org/)
+![alt text](Image/clock-homework.gif)
 
-Once I got it working, I then thought about our discussion of image-pixels and wondered if I could combine the quad-tree with an image of myself to create a self-portrait, where areas with lots of detail got more quads, and areas with less got big blocks of a single color.
 
-<img src="https://git.arts.ac.uk/acole/coding-one-journal/assets/712/67df2631-3225-4c8f-93f2-43bea5b46f35" width="469">
-
-Sketch #1: [ Self-portrait with quadtree](https://editor.p5js.org/)
 
 
 ### Reflecting
 
-After coding for many hours this week I felt rather frustrated. While I was really improving with the technical stuff, I had a hard time imagining a finished work that I thought would be interesting and challenging. Perhaps this is part of learning a new medium?!? But I never used to have this problem as a painter... I also wished I had more time, as my next iteration was to try to use irregular lines, perhaps with noise() or the p5.scribble library, which could be, I think, really cool. But as the week went on I had several realisations about making art with code...
+It is somewhat frustrating overall. As I do not have coding background at all and that two units on this semester call for completely different programming languages and way of working. However, I really wished to have more time to learn more and get a better understanding on codes structure.
