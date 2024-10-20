@@ -36,3 +36,8 @@ Among all the option, I decided to go for loop animation. Depecting the feeling 
 ### Reflecting
 
 It is somewhat frustrating overall. As I do not have coding background at all and that two units on this semester call for completely different programming languages and way of working. However, I really wished to have more time to learn more and get a better understanding on codes structure.
+
+here are my hand written notes for the p5js
+
+![Image/note 1.jpg](Image/IMG_4389.jpg)
+![alt text](Image/IMG_4390.jpg)
