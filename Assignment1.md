@@ -39,5 +39,4 @@ It is somewhat frustrating overall. As I do not have coding background at all an
 
 here are my hand written notes for the p5js
 
-![Image/note 1.jpg](Image/IMG_4389.jpg)
-![alt text](Image/IMG_4390.jpg)
+![Image/note 1.jpg](Image/IMG_4389.jpg)  ![alt text](Image/IMG_4390.jpg)
