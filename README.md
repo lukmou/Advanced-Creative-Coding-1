@@ -18,10 +18,11 @@ Portfolio website (https://lukmou.cargo.site)
 
 Okay, here are some of my past work:
 
-![alt text](<Image/Future Deluxe.jpg>)
+![alt text](<Image/works/future deluxr.jpg>)
 link to the video: https://vimeo.com/866022839
 
-![alt text](Image/Trip.jpg)
+
+![alt text](Image/works/Trip.jpg)
 link to the video: https://www.youtube.com/watch?v=tmPe0CR7fxk&t=1s
 
-![alt text](Image/S-klein.jpg)
+![alt text](Image/works/klein.jpg)

@@ -28,8 +28,7 @@ Among all the option, I decided to go for loop animation. Depecting the feeling 
 
 **Sketch 1**
 
-![alt text](Image/clock-homework.gif)
-
+![alt text](<Image/Ass2/clock-homework (1).gif>)
 
 
 
@@ -39,4 +38,5 @@ It is somewhat frustrating overall. As I do not have coding background at all an
 
 here are my hand written notes for the p5js
 
-![Image/note 1.jpg](Image/IMG_4389.jpg)  ![alt text](Image/IMG_4390.jpg)
+![alt text](Image/Ass1/note1.jpg)
+![alt text](Image/Ass1/note2.jpg)
