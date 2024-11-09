@@ -37,4 +37,3 @@ Practice#2 [Second try](https://editor.p5js.org/lukmou/sketches/x7uGEFe2i)
 Welp....my first loop saving.
 ![alt text](<Image/Ass2/Screenshot 2024-10-27 at 11.02.16 PM.png>)
 
-I will be adding reading reflection later on..thank you for your understanding
