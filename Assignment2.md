@@ -5,7 +5,7 @@
 **READING**
 
 **Critically Conscious Computing: Excerpts** 
-- This is an interesting ones. I do agree to most of the point that was raised. Such that, it is a genuine mistake from an unforeseen problem. Personally, I find that the inequality stems from human error rather than the software itself. As software developers chooose what to teach the software. 
+- This is an interesting ones. I do agree to most of the point that was raised. Such that, it is a genuine mistake from an unforeseen problem. Personally, I find that the inequality stems from human error rather than the software itself. As software developers chooose what to teach the software. Essentially, software and internet are just tool.
 - However, I do not find that totally fair for the article to mainly fixate on TSA example. 
 
 
