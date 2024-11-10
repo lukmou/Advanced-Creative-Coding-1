@@ -15,7 +15,11 @@ It reminds me of my experience of being graphic designer in my previous creative
 
 **CODING**
 
-This week I first tried to recreate the quad-tree algorithm we discussed in class from scratch, without using notes or chat-gpt. 
+**Scene**
+![scene (1)](https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/58b77ec0-3929-41aa-83ea-e9be3485d268)
+
+[code](https://editor.p5js.org/lukmou/sketches/JkhkIjdwN)
+
 
 **REFLECTING**
 
