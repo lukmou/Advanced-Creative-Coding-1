@@ -25,4 +25,6 @@ It reminds me of my experience of being graphic designer in my previous creative
 
 **REFLECTING**
 
-I was planning to used WEBGL for my code assignment. Went down to all the rabbit hole of 
+I was planning to used WEBGL for my code assignment. Went down to all the rabbit hole of creating 3D shapes, lights, shades. The ambition stops when I tried to import my own OBJ file into the mix and I cannot figure out how to fix it. I tried but it was a bit challenging as the Coding Train video also mentioned that p5js has updated the features on importing 3D but I failed to find it. 
+
+Overall, I really do want to explore more on creating 3D in p5js. My initial plan for this homework was really to create a 3D mountain in Blender and import the file to p5js as I find that more intuitive for my way of creating shapes. 
