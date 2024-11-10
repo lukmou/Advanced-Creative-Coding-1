@@ -16,6 +16,8 @@ It reminds me of my experience of being graphic designer in my previous creative
 **CODING**
 
 **Scene**
+
+
 ![scene (1)](https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/58b77ec0-3929-41aa-83ea-e9be3485d268)
 
 [code](https://editor.p5js.org/lukmou/sketches/JkhkIjdwN)
@@ -23,4 +25,4 @@ It reminds me of my experience of being graphic designer in my previous creative
 
 **REFLECTING**
 
-
+I was planning to used WEBGL for my code assignment. Went down to all the rabbit hole of 
