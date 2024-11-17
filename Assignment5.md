@@ -5,8 +5,9 @@
 **READING**
 
 [Manifesto] (https://git.arts.ac.uk/18034563/CCI-Course-Notebook/blob/main/manifesto.md)
+___
+**RESEARCH**
 
-**Research**
 "Critical Software Art"
 The one that speaks to me the most in the context of critical software art is ["Newstweek"](https://julianoliver.com/projects/newstweek/) (2011) by Julian Oliver & Daniil Vasiliev 
 
