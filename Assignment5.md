@@ -4,7 +4,7 @@
 
 **READING**
 
-[Manifesto] (https://git.arts.ac.uk/18034563/CCI-Course-Notebook/blob/main/manifesto.md)
+[Manifesto](https://git.arts.ac.uk/18034563/CCI-Course-Notebook/blob/main/manifesto.md)
 ___
 **RESEARCH**
 
