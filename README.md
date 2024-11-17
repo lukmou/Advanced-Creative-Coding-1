@@ -16,6 +16,9 @@ Portfolio website (https://lukmou.cargo.site)
 * [Assignment #6](Assignment6.md)
 * [Final Project](FinalProject.md)
 
+#### Critical Coder Manifesto
+* [read here](https://git.arts.ac.uk/18034563/CCI-Course-Notebook/blob/main/manifesto.md)
+
 Okay, here are some of my past work:
 
 ![alt text](<Image/works/future deluxr.jpg>)
