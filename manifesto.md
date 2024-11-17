@@ -13,4 +13,4 @@ THE CRITICAL CODER MANIFESTO
 9. The Critical Coder notes that written code expands into social and psychological realms, regulating behaviour between people and the machines they interact with. By understanding this, the Critical Coder seeks to reconstruct user-constraints and social action through means of digital excavation.
 10. The Critical Coder considers the exploit to be the most desirable form of exposure.
 
-11. The Critical Coder sought to remain a connection of technology to analogue way of design.
+[11.] The Critical Coder sought to remain a connection of technology to analogue way of design.
