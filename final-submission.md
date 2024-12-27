@@ -1,6 +1,6 @@
-[Advanced Project Title]
+**Turning Point**
 
-Student Name (Id#): [Insert name and id# here]
+Student Name (Id#): [Natpavee Wanichnatee id#18034563]
 Sketch Link: [Insert sketch link here]
 Project Video: [Insert public link to Panopto video upload]
 Project Description [350–500 words]
