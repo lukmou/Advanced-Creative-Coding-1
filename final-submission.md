@@ -14,5 +14,5 @@ How You Made It: Detail tools, coding concepts, development process and external
 Why You Made It: Explain your motivations, critical thinking, references, inspirations and what you learned. How does this project connect to your broader creative, critical, artistic or academic interests?
 Homework Submissions
 
-Link to Homework 1
+[Link to Homework 1](https://git.arts.ac.uk/18034563/CCI-Course-Notebook/blob/main/Assignment2.md)
 Link to Homework 2
