@@ -26,4 +26,4 @@ Homework Submissions
 
 [Link to Homework 1](https://git.arts.ac.uk/18034563/CCI-Course-Notebook/blob/main/Assignment2.md)
 
-Link to Homework 2
+[Link to Homework 2](https://git.arts.ac.uk/18034563/CCI-Course-Notebook/blob/main/Assignment4.md)
