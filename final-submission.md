@@ -29,10 +29,15 @@ The primary challenge was managing the movement of the shape’s parameters to e
 
 
 
+
+
 **References**: 
 
 
 [<img width="500" alt="5vf8d" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/81db88d2-9d36-4088-ac1f-9f9ed377e9b3">](https://math.stackexchange.com/questions/4659997/math-books-beautifully-designed)
+
+
+[<img width="500" alt="Screenshot 2025-01-02 at 11 07 21 PM" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/11a2c9d1-6a8a-47a7-84ca-969969af5d39">](https://www.researchgate.net/figure/A-snapshot-of-algebraic-topology-see-textTop-left-A-simplicial-chain-complex_fig11_326366942)
 
 
 
