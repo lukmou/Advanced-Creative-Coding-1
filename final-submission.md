@@ -1,6 +1,6 @@
 # Topologically Spectrumed
 
-**Name** : Natpavee Wanichnatee id#18034563
+**Name** : Natpavee Wanichnatee [18034563]
 
 **Sketch Link**: [p5js link](https://editor.p5js.org/lukmou/sketches/HbCOpPQeT)
 
@@ -31,7 +31,9 @@ The primary challenge was managing the movement of the shape’s parameters to e
 
 **References**: 
 
-<img width="500" alt="5vf8d" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/81db88d2-9d36-4088-ac1f-9f9ed377e9b3">
+
+[<img width="500" alt="5vf8d" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/81db88d2-9d36-4088-ac1f-9f9ed377e9b3">](https://math.stackexchange.com/questions/4659997/math-books-beautifully-designed)
+
 
 
 
