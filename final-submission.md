@@ -1,4 +1,4 @@
-# Rotating Spectrum
+# Topologically Spectrumed
 
 **Name** : Natpavee Wanichnatee id#18034563
 
