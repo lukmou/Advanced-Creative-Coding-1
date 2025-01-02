@@ -1,10 +1,10 @@
-**Turning Point**
+# Rotating Spectrum
 
-Student Name (Id#): [Natpavee Wanichnatee id#18034563]
+**Name** : Natpavee Wanichnatee id#18034563
 
-Sketch Link: [Insert sketch link here]
+**Sketch Link**: [Rotating Spectrum](https://editor.p5js.org/lukmou/sketches/HbCOpPQeT)
 
-Project Video: [Insert public link to Panopto video upload]
+**Project Video**: [Insert public link to Panopto video upload]
 
 Project Description [350–500 words]
 
