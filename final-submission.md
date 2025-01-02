@@ -6,28 +6,34 @@
 
 **Project Video**: [Project Video](https://ual.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=00820b1f-2a32-42c0-b170-b25900f65646&start=0)
 
-**Project Description** [350–500 words]
+**Project Description** 
+
+- Topologically Spectrumed is a generative art (loop animation) inspired from a mathematical topology as it was my personal interest. The name is a fun word play of how P5js named each new file with the most random names combination and it has to be a two-word name. An ode to P5js. Developing when my creative practice expands toward 3D modelling (on Blender) during my final year of Graphic Design bachelor degree. Not only constructing 3D geometry, my 3D journey expands into organic shapes. Then I saw a mathematical plug-in function in Blender which gave a more organic shape and decided to dive really deep in creating an organic shape. 
+
+- For this final project, I have decided to recreate an organic shape using p5js as a medium for a self challenge. As a former graphic designer, I am very drawn to fine line vector works and mathematical topology shapes tend to be illustrated with grids. Also, I do like grids too. It was an easy decision-making for the outcome.
+
+- With an adaptation for this project, I was aiming to create a 3D effect sketch without using a WEBGL as my main constraint. Working around 2D lines with some animation movement within the context of mathematical topology, I prioritized aesthetic expression over the use of complex equations. I was particularly drawn to incorporating noise functions and grids as I did enjoy making them in class. I found it fascinating that a seemingly simple concept like manipulating vertices could generate intricate and captivating shapes through the use of loops.
+
+- The project used a Random function to control the vertex movement. Bezier curves constructed with Lerp function. This approach was inspired by the Coding Train tutorials, where I applied and constructed additional vertices to the Bezier shape and let it run on loop.
+The primary challenge was managing the movement of the shape’s parameters to ensure they remained within the frame and that all the variables had been initialised properly. To aid this challenge, I utilized ChatGPT for assistance in development, including optimizing the use of arrays to store and control parameter values effectively. Additionally, adopting a new colour mode; HSB has worked like a magic with the movement flow of the shape. Creating a harmonious visual. 
+
+- Overall, the learning curve up until this project has been steep. Yet, I am very happy with the outcome. This project allowed me to explore computational art in a way that bridges my design background with new technical skills, furthering my interest in generative and interactive art for the next semester.
+
+
 
 **Project Images** 
 
-<img width="1024" alt="RS_2" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/c744fa6d-25c5-4ae1-8f52-e2e834e04749">
-<img width="1024" alt="RS_3" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/13b74c47-f542-496d-be25-84b7ed138e1b">
-<img width="1024" alt="RS_1" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/235e6309-8f84-4ce1-92e3-d9e9acf06e30">
+<img width="800" alt="RS_2" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/c744fa6d-25c5-4ae1-8f52-e2e834e04749">
+<img width="800" alt="RS_3" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/13b74c47-f542-496d-be25-84b7ed138e1b">
+<img width="800" alt="RS_1" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/235e6309-8f84-4ce1-92e3-d9e9acf06e30">
+
 
 
 **References**: 
 
-<img width="655" alt="5vf8d" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/81db88d2-9d36-4088-ac1f-9f9ed377e9b3">
+<img width="500" alt="5vf8d" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/81db88d2-9d36-4088-ac1f-9f9ed377e9b3">
 
 
-
-Project description should include:
-
-What You Made: Describe the type, purpose, and intended experience of your project (e.g., generative art, critical software, interactive installation).
-
-How You Made It: Detail tools, coding concepts, development process and external resources consulted. Be CLEAR about any borrowed code or use of AI tools like ChatGPT.
-
-Why You Made It: Explain your motivations, critical thinking, references, inspirations and what you learned. How does this project connect to your broader creative, critical, artistic or academic interests?
 
 
 
