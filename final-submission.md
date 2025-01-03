@@ -30,8 +30,15 @@ The primary challenge was managing the movement of the shape’s parameters to e
 
 
 
+# References & Design Iteration
 Design process when I was experimenting with grids
 <img width="800" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/1c89a154-f191-4a4b-a3f8-78f5f94f795b">
+
+<img width="800" alt="Screenshot 2025-01-03 at 5 05 49 PM" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/465bb763-67f3-426a-8069-949e234a5813">
+
+<img width="800" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/a7e219ba-196c-4faa-980e-d9e48709737e">
+
+
 
 
 
@@ -40,6 +47,7 @@ Design process when I was experimenting with grids
 
 
 [<img width="500" alt="5vf8d" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/81db88d2-9d36-4088-ac1f-9f9ed377e9b3">](https://math.stackexchange.com/questions/4659997/math-books-beautifully-designed)
+
 
 
 [<img width="500" alt="Screenshot 2025-01-02 at 11 07 21 PM" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/11a2c9d1-6a8a-47a7-84ca-969969af5d39">](https://www.researchgate.net/figure/A-snapshot-of-algebraic-topology-see-textTop-left-A-simplicial-chain-complex_fig11_326366942)
