@@ -12,7 +12,7 @@
 
 - For this final project, I have decided to recreate an organic shape using p5js as a medium for a self challenge. As a former graphic designer, I am very drawn to fine line vector works and mathematical topology shapes tend to be illustrated with grids. Also, I do like grids too. It was an easy decision-making for the outcome.
 
-- With an adaptation for this project, I was aiming to create a 3D effect sketch without using a WEBGL as my main constraint. Working around 2D lines with some animation movement within the context of mathematical topology, I prioritized aesthetic expression over the use of complex equations. I was particularly drawn to incorporating noise functions and grids as I did enjoy making them in class. I found it fascinating that a seemingly simple concept like manipulating vertices could generate intricate and captivating shapes through the use of loops.
+- With an adaptation for this project, I was aiming to create a 3D effect sketch without using a WEBGL as my main constraint. Working around 2D lines with some animated movement , I prioritized aesthetic expression over the use of complex equation of mathematical topology context. I was particularly drawn to incorporating noise functions and grids as I did enjoy making them in class. I found it fascinating that a seemingly simple concept like manipulating vertices could generate intricate and captivating shapes through the use of loops.
 
 - The project used a Random function to control the vertex movement. Bezier curves constructed with Lerp function. This approach was inspired by the Coding Train tutorials, where I applied and constructed additional vertices to the Bezier shape and let it run on loop.
 The primary challenge was managing the movement of the shape’s parameters to ensure they remained within the frame and that all the variables had been initialised properly. To aid this challenge, I utilized ChatGPT for assistance in development, including optimizing the use of arrays to store and control parameter values effectively. Additionally, adopting a new colour mode; HSB has worked like a magic with the movement flow of the shape. Creating a harmonious visual. 
@@ -27,6 +27,11 @@ The primary challenge was managing the movement of the shape’s parameters to e
 <img width="800" alt="RS_3" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/13b74c47-f542-496d-be25-84b7ed138e1b">
 <img width="800" alt="RS_1" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/235e6309-8f84-4ce1-92e3-d9e9acf06e30">
 
+
+
+
+Design process when I was experimenting with grids
+<img width="800" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/1c89a154-f191-4a4b-a3f8-78f5f94f795b">
 
 
 
