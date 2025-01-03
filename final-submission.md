@@ -4,7 +4,7 @@
 
 **Sketch Link**: [p5js link](https://editor.p5js.org/lukmou/sketches/HbCOpPQeT)
 
-**Project Video**: [Topologically Spectrumed]((https://ual.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=447b3854-fb5b-4d11-8844-b25a0119704b))
+**Project Video**: [Topologically Spectrumed](https://ual.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=447b3854-fb5b-4d11-8844-b25a0119704b)
 
 **Project Description** 
 
