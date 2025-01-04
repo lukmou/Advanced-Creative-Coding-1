@@ -33,10 +33,11 @@ The primary challenge was managing the movement of the shape’s parameters to e
 # References & Design Iteration
 Design process when I was experimenting with grids
 <img width="800" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/1c89a154-f191-4a4b-a3f8-78f5f94f795b">
-
+<img width="800" alt="Screenshot 2024-12-28 at 9 33 34 PM" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/03928fd9-b890-427e-b1de-573dfdb06d90">
 <img width="800" alt="Screenshot 2025-01-03 at 5 05 49 PM" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/465bb763-67f3-426a-8069-949e234a5813">
 
 <img width="800" src="https://git.arts.ac.uk/18034563/CCI-Course-Notebook/assets/1313/a7e219ba-196c-4faa-980e-d9e48709737e">
+
 
 
 
